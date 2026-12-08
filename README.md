@@ -114,7 +114,8 @@ Votación y Resolución: Registro de votos mediante clics directos sobre los ava
 **Imágenes de referencia, no representan el aspecto final**
 
 <img width="1570" height="880" alt="{43CA53E9-43C0-451C-BF33-927430D5CF98}" src="https://github.com/user-attachments/assets/26014704-5b38-46e3-9ec4-1a42fe1cbf3c" />
-<img width="1577" height="874" alt="{9EBB38DD-5C4A-4C1D-B56C-791C161F191F}" src="https://github.com/user-attachments/assets/1a62227e-0c5f-4641-a55a-dcf41c9b1f42" />
+<img width="1575" height="879" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
+<img width="1579" height="882" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
 
 **Tipo:** Vertical Slice 2D Sidescroller  
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
