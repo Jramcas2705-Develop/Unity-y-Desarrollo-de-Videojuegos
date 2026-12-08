@@ -110,7 +110,7 @@ Votación y Resolución: Registro de votos mediante clics directos sobre los ava
 
 ---
 
-## Proyecto 4 (Proyecto Intermodular en Desarrollo) – Los Ecos de la Humanidad
+## Proyecto 4 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
 **Imágenes de referencia, no representan el aspecto final**
 
 <img width="1570" height="880" alt="{43CA53E9-43C0-451C-BF33-927430D5CF98}" src="https://github.com/user-attachments/assets/26014704-5b38-46e3-9ec4-1a42fe1cbf3c" />
