@@ -22,6 +22,7 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 <img width="1791" alt="image" src="https://github.com/user-attachments/assets/92ed1c25-a4ba-48d3-a992-45c1499a30d2" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
+<img width="500" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
 
 **Tipo:** Plataformas ambiental 2D Sidescroller
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
@@ -50,7 +51,6 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 <img width="500" alt="1780598452615" src="https://github.com/user-attachments/assets/2b339c31-42ca-48a6-80d1-dc963ae08dad" />
 <img width="500" alt="1780598452628" src="https://github.com/user-attachments/assets/b8289a28-dfd8-4598-9a60-a15e678e24f1" />
 <img width="500" alt="1780598452642" src="https://github.com/user-attachments/assets/02f426e1-be1d-4130-970f-48c8ec775a40" />
-<img width="500" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
 
 **Tipo:** Social / Deducción / Party Game
 **Rol:** Desarrollador Generalista (Programación, Diseño de Niveles, Arte 2D, Animación, UI/UX y Audio)  
