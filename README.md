@@ -23,6 +23,9 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
 <img width="500" alt="{03CF9B2C-33F3-4BA8-BB62-01A1D150CE61}" src="https://github.com/user-attachments/assets/a1cc799d-a0bc-438a-951a-888014ab4e2e" />
 <img width="500" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
+<img width="500" alt="{EEA4F69B-4ED8-4D53-B5F1-01CFC4EABA1F}" src="https://github.com/user-attachments/assets/12694feb-1689-48ee-a265-b59c95b81596" />
+<img width="500" alt="{D26FF2F1-A79C-4184-AD36-E502160DFFE1}" src="https://github.com/user-attachments/assets/6dd56724-e51c-4639-a5e4-9e6e4ee36cd9" />
+<img width="500" alt="{33218E62-901A-41E0-AE2D-9FE4DC82F6A5}" src="https://github.com/user-attachments/assets/6c8f7588-4e28-4fa7-8867-69338437531a" />
 
 **Tipo:** Plataformas ambiental 2D Sidescroller
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
