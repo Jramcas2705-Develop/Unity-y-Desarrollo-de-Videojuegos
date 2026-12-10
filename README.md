@@ -23,7 +23,7 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 <img width="1575" height="879" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
 <img width="1579" height="882" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
 
-**Tipo:** Vertical Slice 2D Sidescroller  
+**Tipo:** Plataformas ambiental 2D Sidescroller
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
 **Tecnologías:** Unity 2D, C#, URP, Raycast, Tiled, Aseprite  
 
