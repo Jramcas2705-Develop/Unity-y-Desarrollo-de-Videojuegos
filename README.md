@@ -4,14 +4,16 @@
 He trabajado de forma **independiente en todos los proyectos**: programación, diseño de niveles, creación de assets, animaciones básicas, HUD, sonido y documentación.  
 
 Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambiental**, donde los escenarios cuentan la historia al jugador.
+
 ---
 
 ## 📂 Índice de proyectos
 
-4. [Proyecto 1 – Los Ecos de la Humanidad (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
-3. [Proyecto 2 - El Juego del Impostor](#proyecto-3---El-Juego-del-Impostor)
-2. [Proyecto 3 – Your Last Breath (Sidescroller de zombies)](#proyecto-2---your-last-breath)  
-1. [Proyecto 4 – Prototipo de IA Básica y Persecución](#proyecto-1---prototipo-de-ia-básica-y-persecución)  
+1. [Proyecto 1 – Los Ecos de la Humanidad (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
+2. [Proyecto 2 - El Juego del Impostor](#proyecto-3---El-Juego-del-Impostor)
+3. [Proyecto 3 – Your Last Breath (Sidescroller de zombies)](#proyecto-2---your-last-breath)  
+4. [Proyecto 4 – Prototipo de IA Básica y Persecución](#proyecto-1---prototipo-de-ia-básica-y-persecución)
+
 ---
 
 ## Proyecto 1 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
@@ -39,6 +41,7 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 
 **Gameplay:** *(video próximamente)*  
 **GDD:** “Los Ecos de la Humanidad – Vertical Slice” *([Enlace en Google Docs](https://docs.google.com/document/d/18R9TLyks1joYMlBXHM-8ynUdv5Eb7toh8SYlquyo0ow/edit?usp=sharing))*
+
 ---
 
 ## Proyecto 2 – El Juego del Impostor
@@ -89,6 +92,7 @@ Votación y Resolución: Registro de votos mediante clics directos sobre los ava
 - Dirección de arte técnica
 - Programación orientada a objetos y objetos instanciables
 - Arquitectura de sistemas
+
 ---
 
 ## Proyecto 3 – Your Last Breath (Sidescroller de zombies)
@@ -110,7 +114,8 @@ Juego ambientado en una ciudad en ruinas. El jugador debe avanzar usando sigilo 
 - Mecánicas de sigilo y escondites  
 - HUD de salud y munición  
 - Gestión de loot y objetos  
-- Nivel diseñado con Tilemaps  
+- Nivel diseñado con Tilemaps
+ 
 ---
 
 ## Proyecto 4 – Prototipo de IA Básica y Persecución
@@ -140,7 +145,8 @@ Prototipo de IA donde un enemigo patrulla una ruta y persigue al jugador al ser 
 - **Aseprite** para sprites y assets  
 - **Tiled** para diseño de niveles  
 - **URP y Shaders básicos**  
-- **GitHub Copilot** como apoyo en programación  
+- **GitHub Copilot** como apoyo en programación
+
 ---
 
 ## 📌 Aprendizajes clave
@@ -152,5 +158,6 @@ Prototipo de IA donde un enemigo patrulla una ruta y persigue al jugador al ser 
 - Diseño de niveles con narrativa ambiental  
 - Técnicas de game feel (coyote time, input buffer)  
 - Integración de assets 2D y tilemaps  
-- Gestión de workflow y organización de scripts  
+- Gestión de workflow y organización de scripts
+
 ---
