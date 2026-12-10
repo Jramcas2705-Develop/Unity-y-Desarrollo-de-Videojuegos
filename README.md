@@ -9,7 +9,7 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 
 ## 📂 Índice de proyectos
 
-1. [Proyecto 1 – Los Ecos de la Humanidad (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
+1. [Proyecto 1 – Echoes of Humanity (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
 2. [Proyecto 2 - El Juego del Impostor](#proyecto-3---El-Juego-del-Impostor)
 3. [Proyecto 3 – Your Last Breath (Sidescroller de zombies)](#proyecto-2---your-last-breath)  
 4. [Proyecto 4 – Prototipo de IA Básica y Persecución](#proyecto-1---prototipo-de-ia-básica-y-persecución)
