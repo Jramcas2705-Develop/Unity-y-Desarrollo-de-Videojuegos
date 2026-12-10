@@ -1,65 +1,47 @@
 # 🎮 Portafolio de Desarrollo y Diseño de Videojuegos en Unity
 
-¡Hola! soy **José Ángel**, desarrollador y diseñador de videojuegos en formación, actualmente cursando **Grado Superior en Desarrollo de Aplicaciones Web**.  
+¡Hola! soy **José Ángel**, desarrollador y diseñador de videojuegos en formación, actualmente cursando el 2º año del **Grado Superior en Desarrollo de Aplicaciones Web**.  
 He trabajado de forma **independiente en todos los proyectos**: programación, diseño de niveles, creación de assets, animaciones básicas, HUD, sonido y documentación.  
 
 Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambiental**, donde los escenarios cuentan la historia al jugador.
-
 ---
 
 ## 📂 Índice de proyectos
 
-1. [Proyecto 1 – Prototipo de IA Básica y Persecución](#proyecto-1---prototipo-de-ia-básica-y-persecución)  
-2. [Proyecto 2 – Your Last Breath (Sidescroller de zombies)](#proyecto-2---your-last-breath)  
-3. [Proyecto 3 - El Juego del Impostor](#proyecto-3---El-Juego-del-Impostor)
-4. [Proyecto 4 – Los Ecos de la Humanidad (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
-
+4. [Proyecto 1 – Los Ecos de la Humanidad (Vertical Slice 2D Sidescroller)](#proyecto-4---los-ecos-de-la-humanidad)
+3. [Proyecto 2 - El Juego del Impostor](#proyecto-3---El-Juego-del-Impostor)
+2. [Proyecto 3 – Your Last Breath (Sidescroller de zombies)](#proyecto-2---your-last-breath)  
+1. [Proyecto 4 – Prototipo de IA Básica y Persecución](#proyecto-1---prototipo-de-ia-básica-y-persecución)  
 ---
 
-## Proyecto 1 – Prototipo de IA Básica y Persecución
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ae87468b-6ec3-4cdb-ba48-e07fcea5abcb" />
+## Proyecto 1 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
+**Imágenes de referencia, no representan el aspecto final**
 
-**Gameplay:** [Ver video](https://youtu.be/FiqMQlusgic)
+<img width="1570" height="880" alt="{43CA53E9-43C0-451C-BF33-927430D5CF98}" src="https://github.com/user-attachments/assets/26014704-5b38-46e3-9ec4-1a42fe1cbf3c" />
+<img width="1575" height="879" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
+<img width="1579" height="882" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
 
-**Tipo:** Prueba técnica Unity3D  
-**Rol:** Desarrollo completo (programación, IA, nivel básico)  
-**Tecnologías:** Unity 3D, C#, NavMesh, Raycast, FSM  
+**Tipo:** Vertical Slice 2D Sidescroller  
+**Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
+**Tecnologías:** Unity 2D, C#, URP, Raycast, Tiled, Aseprite  
 
 **Descripción:**  
-Prototipo de IA donde un enemigo patrulla una ruta y persigue al jugador al ser detectado. Permite comprender conceptos de **Finite State Machine (FSM)** aplicados a videojuegos.
+Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la humanidad es un juego de plataformas ambiental 2D sidescroller que transcurre en un remoto planeta nublado, con vastas playas donde gigantescas naves de transporte reposan en ruinas tras haber llevado a la mitad de la humanidad hacia su perdición, el jugador asume el papel de “Gran Enterrador” cuya misión es recuperar los ecos de la humanidad (Recuerdos y objetos cotidianos de la cultura humana). El objetivo es transmitir **curiosidad, tragedia, drama y misterio**.
 
 **Características clave:**
 
-- Patrulla con NavMesh y ruta predefinida  
-- Detección por Raycast  
-- Persecución del jugador  
-- Evasión de obstáculos
+- Triggers de daño y efectos ambientales  
+- Elementos de HUD: salud, notificaciones, botones  
+- Efecto Parallax para profundidad y atmósfera  
+- Diseño de nivel enfocado en narrativa ambiental  
+- Vertical Slice de 10–15 minutos jugables
+- Efectos de PostProcesado y composición  
 
+**Gameplay:** *(video próximamente)*  
+**GDD:** “Los Ecos de la Humanidad – Vertical Slice” *([Enlace en Google Docs](https://docs.google.com/document/d/18R9TLyks1joYMlBXHM-8ynUdv5Eb7toh8SYlquyo0ow/edit?usp=sharing))*
 ---
 
-## Proyecto 2 – Your Last Breath (Sidescroller de zombies)
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/76d5fd9c-b997-42ac-b422-1654f4c5f5b3" />
-
-**Gameplay:** [Ver video](https://youtu.be/kur3Hj57bBY?feature=shared)
-
-**Tipo:** Sidescroller 2D de sigilo y combate  
-**Rol:** Desarrollo completo (programación, IA de enemigos, diseño de niveles, HUD, assets)  
-**Tecnologías:** Unity 2D, C#, URP, Raycast, Aseprite, Tilemaps  
-
-**Descripción:**  
-Juego ambientado en una ciudad en ruinas. El jugador debe avanzar usando sigilo o combate básico, con enemigos que patrullan de forma orgánica y sincronizada. Incluye sistema de escondites, HUD de salud y munición, y loot básico.
-
-**Características clave:**
-
-- Patrullaje aleatorio y orgánico  
-- Sistema de detección y persecución de enemigos  
-- Mecánicas de sigilo y escondites  
-- HUD de salud y munición  
-- Gestión de loot y objetos  
-- Nivel diseñado con Tilemaps  
-
----
-## Proyecto 3 – El Juego del Impostor
+## Proyecto 2 – El Juego del Impostor
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/dad8af99-5428-43af-89e2-6b8b163375b7" />
 <img width="500" alt="1780598452615" src="https://github.com/user-attachments/assets/2b339c31-42ca-48a6-80d1-dc963ae08dad" />
@@ -107,35 +89,48 @@ Votación y Resolución: Registro de votos mediante clics directos sobre los ava
 - Dirección de arte técnica
 - Programación orientada a objetos y objetos instanciables
 - Arquitectura de sistemas
-
 ---
 
-## Proyecto 4 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
-**Imágenes de referencia, no representan el aspecto final**
+## Proyecto 3 – Your Last Breath (Sidescroller de zombies)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/76d5fd9c-b997-42ac-b422-1654f4c5f5b3" />
 
-<img width="1570" height="880" alt="{43CA53E9-43C0-451C-BF33-927430D5CF98}" src="https://github.com/user-attachments/assets/26014704-5b38-46e3-9ec4-1a42fe1cbf3c" />
-<img width="1575" height="879" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
-<img width="1579" height="882" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
+**Gameplay:** [Ver video](https://youtu.be/kur3Hj57bBY?feature=shared)
 
-**Tipo:** Vertical Slice 2D Sidescroller  
-**Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
-**Tecnologías:** Unity 2D, C#, URP, Raycast, Tiled, Aseprite  
+**Tipo:** Sidescroller 2D de sigilo y combate  
+**Rol:** Desarrollo completo (programación, IA de enemigos, diseño de niveles, HUD, assets)  
+**Tecnologías:** Unity 2D, C#, URP, Raycast, Aseprite, Tilemaps  
 
 **Descripción:**  
-Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la humanidad es un juego de plataformas ambiental 2D sidescroller que transcurre en un remoto planeta nublado, con vastas playas donde gigantescas naves de transporte reposan en ruinas tras haber llevado a la mitad de la humanidad hacia su perdición, el jugador asume el papel de “Gran Enterrador” cuya misión es recuperar los ecos de la humanidad (Recuerdos y objetos cotidianos de la cultura humana). El objetivo es transmitir **curiosidad, tragedia, drama y misterio**.
+Juego ambientado en una ciudad en ruinas. El jugador debe avanzar usando sigilo o combate básico, con enemigos que patrullan de forma orgánica y sincronizada. Incluye sistema de escondites, HUD de salud y munición, y loot básico.
 
 **Características clave:**
 
-- Triggers de daño y efectos ambientales  
-- Elementos de HUD: salud, notificaciones, botones  
-- Efecto Parallax para profundidad y atmósfera  
-- Diseño de nivel enfocado en narrativa ambiental  
-- Vertical Slice de 10–15 minutos jugables
-- Efectos de PostProcesado y composición  
+- Patrullaje aleatorio y orgánico  
+- Sistema de detección y persecución de enemigos  
+- Mecánicas de sigilo y escondites  
+- HUD de salud y munición  
+- Gestión de loot y objetos  
+- Nivel diseñado con Tilemaps  
+---
 
-**Gameplay:** *(video próximamente)*  
-**GDD:** “Los Ecos de la Humanidad – Vertical Slice” *([Enlace en Google Docs](https://docs.google.com/document/d/18R9TLyks1joYMlBXHM-8ynUdv5Eb7toh8SYlquyo0ow/edit?usp=sharing))*
+## Proyecto 4 – Prototipo de IA Básica y Persecución
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ae87468b-6ec3-4cdb-ba48-e07fcea5abcb" />
 
+**Gameplay:** [Ver video](https://youtu.be/FiqMQlusgic)
+
+**Tipo:** Prueba técnica Unity3D  
+**Rol:** Desarrollo completo (programación, IA, nivel básico)  
+**Tecnologías:** Unity 3D, C#, NavMesh, Raycast, FSM  
+
+**Descripción:**  
+Prototipo de IA donde un enemigo patrulla una ruta y persigue al jugador al ser detectado. Permite comprender conceptos de **Finite State Machine (FSM)** aplicados a videojuegos.
+
+**Características clave:**
+
+- Patrulla con NavMesh y ruta predefinida  
+- Detección por Raycast  
+- Persecución del jugador  
+- Evasión de obstáculos
 ---
 
 ## 🛠️ Tecnologías y herramientas
@@ -146,7 +141,6 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 - **Tiled** para diseño de niveles  
 - **URP y Shaders básicos**  
 - **GitHub Copilot** como apoyo en programación  
-
 ---
 
 ## 📌 Aprendizajes clave
@@ -159,5 +153,4 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 - Técnicas de game feel (coyote time, input buffer)  
 - Integración de assets 2D y tilemaps  
 - Gestión de workflow y organización de scripts  
-
 ---
