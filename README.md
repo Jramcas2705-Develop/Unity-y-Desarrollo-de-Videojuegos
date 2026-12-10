@@ -21,7 +21,7 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 
 <img width="1791" alt="image" src="https://github.com/user-attachments/assets/92ed1c25-a4ba-48d3-a992-45c1499a30d2" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
+<img width="500" alt="{03CF9B2C-33F3-4BA8-BB62-01A1D150CE61}" src="https://github.com/user-attachments/assets/a1cc799d-a0bc-438a-951a-888014ab4e2e" />
 <img width="500" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
 
 **Tipo:** Plataformas ambiental 2D Sidescroller
