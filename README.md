@@ -20,12 +20,12 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 **Imágenes de referencia, no representan el aspecto final**
 
 <img width="1791" alt="image" src="https://github.com/user-attachments/assets/92ed1c25-a4ba-48d3-a992-45c1499a30d2" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
-<img width="300" alt="{03CF9B2C-33F3-4BA8-BB62-01A1D150CE61}" src="https://github.com/user-attachments/assets/a1cc799d-a0bc-438a-951a-888014ab4e2e" />
-<img width="300" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
-<img width="300" alt="{EEA4F69B-4ED8-4D53-B5F1-01CFC4EABA1F}" src="https://github.com/user-attachments/assets/12694feb-1689-48ee-a265-b59c95b81596" />
-<img width="300" alt="{D26FF2F1-A79C-4184-AD36-E502160DFFE1}" src="https://github.com/user-attachments/assets/6dd56724-e51c-4639-a5e4-9e6e4ee36cd9" />
-<img width="300" alt="{33218E62-901A-41E0-AE2D-9FE4DC82F6A5}" src="https://github.com/user-attachments/assets/6c8f7588-4e28-4fa7-8867-69338437531a" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
+<img width="400" alt="{03CF9B2C-33F3-4BA8-BB62-01A1D150CE61}" src="https://github.com/user-attachments/assets/a1cc799d-a0bc-438a-951a-888014ab4e2e" />
+<img width="400" alt="{B019E56F-0D78-46C1-BE53-F978A92986D0}" src="https://github.com/user-attachments/assets/96ae9d25-e75f-4af7-9a05-73fca9167359" />
+<img width="400" alt="{EEA4F69B-4ED8-4D53-B5F1-01CFC4EABA1F}" src="https://github.com/user-attachments/assets/12694feb-1689-48ee-a265-b59c95b81596" />
+<img width="400" alt="{D26FF2F1-A79C-4184-AD36-E502160DFFE1}" src="https://github.com/user-attachments/assets/6dd56724-e51c-4639-a5e4-9e6e4ee36cd9" />
+<img width="400" alt="{33218E62-901A-41E0-AE2D-9FE4DC82F6A5}" src="https://github.com/user-attachments/assets/6c8f7588-4e28-4fa7-8867-69338437531a" />
 
 **Tipo:** Plataformas ambiental 2D Sidescroller
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
@@ -50,10 +50,10 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 
 ## Proyecto 2 – El Juego del Impostor
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/dad8af99-5428-43af-89e2-6b8b163375b7" />
-<img width="300" alt="1780598452615" src="https://github.com/user-attachments/assets/2b339c31-42ca-48a6-80d1-dc963ae08dad" />
-<img width="300" alt="1780598452628" src="https://github.com/user-attachments/assets/b8289a28-dfd8-4598-9a60-a15e678e24f1" />
-<img width="300" alt="1780598452642" src="https://github.com/user-attachments/assets/02f426e1-be1d-4130-970f-48c8ec775a40" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/dad8af99-5428-43af-89e2-6b8b163375b7" />
+<img width="400" alt="1780598452615" src="https://github.com/user-attachments/assets/2b339c31-42ca-48a6-80d1-dc963ae08dad" />
+<img width="400" alt="1780598452628" src="https://github.com/user-attachments/assets/b8289a28-dfd8-4598-9a60-a15e678e24f1" />
+<img width="400" alt="1780598452642" src="https://github.com/user-attachments/assets/02f426e1-be1d-4130-970f-48c8ec775a40" />
 
 **Tipo:** Social / Deducción / Party Game
 **Rol:** Desarrollador Generalista (Programación, Diseño de Niveles, Arte 2D, Animación, UI/UX y Audio)  
