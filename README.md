@@ -19,9 +19,9 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 ## Proyecto 1 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
 **Imágenes de referencia, no representan el aspecto final**
 
-<img width="1570" height="880" alt="{43CA53E9-43C0-451C-BF33-927430D5CF98}" src="https://github.com/user-attachments/assets/26014704-5b38-46e3-9ec4-1a42fe1cbf3c" />
-<img width="1575" height="879" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
-<img width="1579" height="882" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
+<img width="1791" alt="image" src="https://github.com/user-attachments/assets/92ed1c25-a4ba-48d3-a992-45c1499a30d2" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2515a01e-5e82-41b9-97c7-8931155f112a" />
 
 **Tipo:** Plataformas ambiental 2D Sidescroller
 **Rol:** Desarrollo completo (programación, diseño de niveles, assets, animaciones, HUD, triggers y efectos ambientales)  
