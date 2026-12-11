@@ -17,7 +17,7 @@ Mi enfoque principal es **Unity 2D**, **diseño de niveles** y **narrativa ambie
 ---
 
 ## Proyecto 1 (Proyecto Intermodular en Desarrollo) – Echoes of Humanity
-**Imágenes de referencia, no representan el aspecto final**
+**Proyecto en desarrollo, puede no representar el aspecto final**
 
 <img width="1791" alt="image" src="https://github.com/user-attachments/assets/92ed1c25-a4ba-48d3-a992-45c1499a30d2" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/19a65fb6-47c8-400a-8c2c-cc1c387392d6" />
