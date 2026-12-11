@@ -43,7 +43,7 @@ Juego con enfoque en **ambientación, exploración y plataformeo**. Ecos de la h
 - Vertical Slice de 10–15 minutos jugables
 - Efectos de PostProcesado y composición  
 
-**Gameplay:** *[Ver video](https://youtu.be/7BKDnE_Iy0A)*  
+**Gameplay:** *[Ver video](https://youtu.be/qZRkuroxNKg?is=henUvbnAhLn9owYT)*  
 **GDD:** “Los Ecos de la Humanidad – Vertical Slice” *([Enlace en Google Docs](https://docs.google.com/document/d/18R9TLyks1joYMlBXHM-8ynUdv5Eb7toh8SYlquyo0ow/edit?usp=sharing))*
 
 ---
